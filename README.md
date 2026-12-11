@@ -10,9 +10,9 @@ Releases, OTA metadata, changelogs, and issue tracking for RisingOS Revived on t
 
 ## Source Trees
 
-- **Device Tree:** [ayusc/android_device_xiaomi_gold](https://github.com/ayusc/android_device_xiaomi_gold) (`lineage-24.0`)
-- **Vendor Tree:** [ayusc/android_vendor_xiaomi_gold](https://github.com/ayusc/android_vendor_xiaomi_gold) (`lineage-24.0`)
-- **Local Manifests:** [ayusc/local_manifests](https://github.com/ayusc/local_manifests) (`lineage-24.0`)
+- **Device Tree:** [ayusc/android_device_xiaomi_gold](https://github.com/ayusc/android_device_xiaomi_gold) (`seventeen`)
+- **Vendor Tree:** [ayusc/android_vendor_xiaomi_gold](https://github.com/ayusc/android_vendor_xiaomi_gold) (`seventeen`)
+- **Local Manifests:** [ayusc/local_manifests](https://github.com/ayusc/local_manifests) (`seventeen`)
 
 ## Issue Reporting
 
