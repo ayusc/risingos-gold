@@ -6,7 +6,6 @@ Releases, OTA metadata, changelogs, and issue tracking for RisingOS Revived on t
 
 - **GAPPS OTA:** `updates/GAPPS/gold.json`
 - **Vanilla OTA:** `updates/VANILLA/gold.json`
-- **Default OTA:** `updates/gold.json`
 - **Changelog:** [`changelog.txt`](changelog.txt)
 
 ## Source Trees
