@@ -1,0 +1,22 @@
+=========================================
+RisingOS 9.0 Update (2026-11-28)
+=========================================
+- Fixed Settings user profile photo crash and added fallback
+- Removed X-Reality Engine and Triluminous Pro options from Display Engine
+- Fixed Dynamic Island stopwatch and chronometer freezing/syncing
+- Fixed Dynamic Island Spotify lyrics synchronization
+- Stabilized Dynamic Island timer width using tabular figures (eliminated expanding/contracting jitter)
+- Constrained Dynamic Island capsule height and padding to fit status bar
+- Set Dynamic Island default vertical offset to 15 (1.5dp) for punch-hole centering
+- Set default and minimum cutout ring gap to 700
+- Fixed 60Hz and 90Hz low brightness screen flickering
+- Fixed secondary seed color theming toggle and persistence
+- Neutralized ROM-level PIF and Keystore2 hooks to allow external modules
+- Hardened SELinux sepolicy (removed shell and dumpstate auto-transitions to su)
+- Granted carrier sepolicy permissions and bionic hide exemptions for app_zygote
+- Prevented orphan task and permission visibility discrepancies in System Server
+
+=========================================
+RisingOS 9.0 Initial Release (2026-11-09)
+=========================================
+- Initial RisingOS Community Release
