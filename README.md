@@ -1,6 +1,6 @@
-# RisingOS Revived for Xiaomi Redmi Note 13 5G (gold)
+# Redmi Note 13 5G/13R Pro/POCO X6 Neo 5G (gold/iron) RisingOS Revived
 
-Releases, OTA metadata, changelogs, and issue tracking for RisingOS Revived on the Redmi Note 13 5G / Redmi Note 13R Pro / POCO X6 Neo 5G (`gold` / `iron`).
+Releases, OTA metadata, changelogs, and issue tracking for RisingOS Revived on the Redmi Note 13 5G/13R Pro/POCO X6 Neo 5G (`gold`/`iron`).
 
 ## OTA Feeds & Changelogs
 
